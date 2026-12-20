@@ -61,7 +61,7 @@ form.addEventListener('submit', async (event) => {
     if (authError) throw new Error('Sign-in failed: ' + authError.message);
     statusBox.textContent = 'Signed in. Calling register_institution…';
     const { data, error } = await client.rpc('register_institution', {
-      p_name: 'KLASORA Test School B',
+      p_name: 'KLASORA Test School Beta',
       p_slug: 'klasora-test-school-alpha',
       p_type: 'secondary',
       p_country_code: 'NG',
